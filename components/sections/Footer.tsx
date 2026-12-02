@@ -4,7 +4,6 @@ import { Wordmark } from "@/components/Wordmark";
 import { addressLine1, addressLine2, business, directionsUrl, smsHref, telHref } from "@/lib/business";
 import { servicePages } from "@/lib/services";
 import { InstagramIcon } from "@/components/icons/InstagramIcon";
-import { isLive } from "@/lib/site";
 import { container } from "@/lib/ui";
 
 export function Footer() {
@@ -121,7 +120,6 @@ export function Footer() {
 
       <div className={`${container} mt-16 border-t border-line pt-8 text-[0.9375rem] text-muted`}>
         <p>© 2026 {business.name}</p>
-        {!isLive && <p className="mt-1">Concept preview by Lee Enterprises Unlimited.</p>}
         <p className="mt-1">
           Built and operated by{" "}
           <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
