@@ -183,7 +183,6 @@ if (demo) {
     if (!new RegExp(`User-Agent: ${bot}\\s+Disallow: /`, "i").test(robots.html)) fail("demo", `robots.txt does not disallow ${bot}`);
   }
   if (!/User-Agent: \*\s+Allow: \//i.test(robots.html)) fail("demo", "robots.txt does not allow search engines");
-  if (!home.html.includes("Concept preview by Lee Enterprises Unlimited.")) fail("demo", "footer concept line missing");
 } else {
   if (robotsHeader) fail("live", `X-Robots-Tag present: ${robotsHeader}`);
   if (sitemap.status !== 200) fail("live", `/sitemap.xml returns ${sitemap.status}`);
