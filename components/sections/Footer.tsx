@@ -122,6 +122,13 @@ export function Footer() {
       <div className={`${container} mt-16 border-t border-line pt-8 text-[0.9375rem] text-muted`}>
         <p>© 2026 {business.name}</p>
         {!isLive && <p className="mt-1">Concept preview by Lee Enterprises Unlimited.</p>}
+        <p className="mt-1">
+          Built and operated by{" "}
+          <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
+            Lee Enterprises Unlimited
+          </a>
+          .
+        </p>
       </div>
     </footer>
   );
